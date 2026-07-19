@@ -14,8 +14,8 @@
     <!--navbar-->
     <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
         <h1 class="text-2xl">Greenden</h1>
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
-            class="w-6 h-6 md:hidden ">
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="w-6 h-6 md:hidden cursor-pointer ">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
         </svg>
         <ul class="flex gap-5 text-gray-600 hidden md:flex">
@@ -25,15 +25,27 @@
         </ul>
     </nav>
 
+    <!--side navbar-->
+    <section id="sidenav" class="bg-green-100 fixed z-20 top-0 p-3 transition-all duration-1000" style="width: 50%; height: 100vh; right: -50%; ">
+        <div class="text-right p-5">
+            <p id="close-nav" class="inline cursor-pointer">X</p>
+        </div>
+        <ul class="flex flex-col gap-10 items-center text-gray-600">
+            <li><a class="hover:underline hover:text-black" href="./index.html">Home</a></li>
+            <li><a class="hover:underline hover:text-black" href="./Product.html">Product</a></li>
+            <li><a class="hover:underline hover:text-black" href="./Contact.html">Contact</a></li>
+        </ul>
+    </section>
+
     <!--Header-->
     <section class="text-center mt-5 p-3">
         <h1 class="text-3xl font-bold">Our Products</h1>
-        <input type="text" class="border border-black mt-5 p-2" style="width: 80%;" placeholder="Search a Product...">
+        <input id="search" type="text" class="border border-black mt-5 p-2" style="width: 80%;" placeholder="Search a Product...">
     </section>
 
     <!--Image section-->
     <section class="text-center mt-5">
-        <div class="grid grid-cols-2 md:grid-cols-4  gap-5">
+        <div id="product-container" class="grid grid-cols-2 md:grid-cols-4  gap-5">
             <div>
                 <img src="./images/white_rose.png" alt="" class="inline hover:shadow-xl transform hover:-translate-y-2">
                 <h1>white Rose</h1>
@@ -85,6 +97,7 @@
         <p>@ 2026 Greenday.com</p>
     </section>
 
+    <script src="Product.js"></script>
 </body>
 
 </html>
